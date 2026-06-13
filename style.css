@@ -1,0 +1,126 @@
+ body {
+     font-family: Arial, sans-serif;
+     margin: 30px;
+     background-color: #f4f4f4;
+ }
+
+ .contenedor {
+     background: white;
+     padding: 20px;
+     border-radius: 8px;
+     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+     max-width: 800px;
+     margin: auto;
+ }
+
+ .inputs-grupo {
+     margin-bottom: 20px;
+     display: flex;
+     gap: 10px;
+ }
+
+ input {
+     padding: 8px;
+     border: 1px solid #ccc;
+     border-radius: 4px;
+ }
+
+ button {
+     padding: 8px 15px;
+     background-color: #28a745;
+     color: white;
+     border: none;
+     border-radius: 4px;
+     cursor: pointer;
+ }
+
+ button:hover {
+     background-color: rebeccapurple;
+ }
+
+ button.btn-eliminar {
+     background-color: #791a23;
+ }
+
+ button.btn-eliminar:hover {
+     background-color: #dc3545;
+ }
+
+ table {
+     width: 100%;
+     border-collapse: collapse;
+     margin-top: 20px;
+ }
+
+ th,
+ td {
+     border: 1px solid #ddd;
+     padding: 10px;
+     text-align: left;
+ }
+
+ th {
+     background-color: #f2f2f2;
+ }
+
+ 
+ /* Transición suave para el cambio de luces */
+ body,
+ .contenedor {
+     transition: background-color 0.4s ease, color 0.4s ease;
+ }
+
+ /* El contenedor del switch */
+ .switch {
+     position: relative;
+     display: inline-block;
+     width: 50px;
+     height: 24px;
+ }
+
+ .switch input {
+     opacity: 0;
+     width: 0;
+     height: 0;
+ }
+
+ .slider {
+     position: absolute;
+     cursor: pointer;
+     top: 0;
+     left: 0;
+     right: 0;
+     bottom: 0;
+     background-color: #1aa33a;
+     transition: .4s;
+     border-radius: 24px;
+ }
+ .slider:hover {
+    background-color: rebeccapurple;
+ }
+
+ .slider:before {
+     position: absolute;
+     content: "";
+     height: 16px;
+     width: 16px;
+     left: 4px;
+     bottom: 4px;
+     background-color: white;
+     transition: .4s;
+     border-radius: 50%;
+ }
+
+
+
+ input:checked+.slider {
+     background-color: #2196F3;
+ }
+
+ input:checked+.slider:hover {
+    background-color: rgb(198, 201, 0);
+ }
+
+ input:checked+.slider:before {
+     transform: translateX(26px);
+ }

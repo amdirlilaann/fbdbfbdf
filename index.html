@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba Parte 1 - Lista con Cálculos</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <div style="max-width: 800px; margin: 10px auto; text-align: right;">
+    <span style="font-weight: bold; margin-right: 5px;">Modo Oscuro:</span>
+    <label class="switch">
+        <input type="checkbox" id="checkboxModo">
+        <span class="slider"></span>
+    </label>
+</div>
+
+    <div class="contenedor">
+        <h1>Registrar Items</h1>
+
+        <div class="inputs-grupo">
+            <input type="text" id="nombreProducto" placeholder="Producto">
+            <input type="number" id="inputCantidad" placeholder="Cantidad" min="1">
+            <input type="number" id="inputMonto" placeholder="Monto $" min="0">
+            <button id="btnAnadir">Añadir a la Tabla</button>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Cantidad</th>
+                    <th>Monto</th>
+                    <th>Subtotal</th>
+                    <th>Acción</th>
+                    
+                </tr>
+            </thead>
+            <tbody id="itemsTabla">
+            </tbody>
+        </table>
+
+        <h2>Total Global: $<span id="totalGlobal">0</span></h2>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
